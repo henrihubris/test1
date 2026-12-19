@@ -1,4 +1,4 @@
-
+print("test")
 const tekst = document.getElementById("tekst");
 
 const button = document.getElementById("button");
